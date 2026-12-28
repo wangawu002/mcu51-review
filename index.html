@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#18243e;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif;--blue:#4845c6;--pale:#efefff;--line:#e0e5ef;--muted:#63708a}header{background:white;border-bottom:1px solid var(--line)}.wrap{width:min(1140px,94%);margin:auto}.row,nav,form,.logo{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.logo{font-weight:800;font-size:20px;letter-spacing:.3px}.logo svg{width:38px}nav button{height:74px;border-radius:0;border-bottom:3px solid transparent;font-size:16px;color:var(--muted)}nav .on{border-color:var(--blue);color:var(--blue);font-weight:bold}button,input{font:inherit;color:inherit;background:none;border:none;border-radius:9px;padding:8px 14px;font-size:14px}button{cursor:pointer;transition:background .15s}button:hover{background:#eff1fc}button:disabled{opacity:.4;cursor:default}.primary,.primary:hover,.grid .on{background:var(--blue);color:white}.primary:hover{background:#3835b0}.soft,.tag{background:var(--pale);color:var(--blue);font-weight:600}.tag{font-size:14px;border-radius:6px;padding:4px 10px}.line,input{border:1px solid #d8deeb;background:white}input{width:0;flex:1;min-width:50px;font-size:16px;padding:7px 12px}.layout{display:grid;grid-template-columns:293px minmax(0,1fr);gap:24px;padding:28px 0 60px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:26px;box-shadow:0 4px 16px #23366b04}aside.card{padding:20px;align-self:start}h1,h2,h3,p{margin:0}h1{font-size:22px;line-height:1.6;margin:19px 0 22px;overflow-wrap:anywhere}h2{font-size:19px}h3{font-size:16px}small,.muted{color:var(--muted);font-size:14px}.tabs{display:flex;padding:4px;background:#f1f3f9;border-radius:10px;margin:16px 0 12px}.tabs button{flex:1;padding:6px;color:var(--muted)}.tabs .on{background:white;color:var(--blue);font-weight:650;box-shadow:0 1px 4px #3346771a}hr{border:0;border-top:1px solid var(--line);margin:21px 0}summary{cursor:pointer;font-weight:600;font-size:15px;padding:9px 0}summary small{float:right;font-weight:400}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:6px 0 15px}.grid button{font:500 14px/36px system-ui;padding:0;border:1px solid var(--line);border-radius:8px;position:relative}.grid button.mark:after{position:absolute;content:"";width:6px;height:6px;border-radius:50%;background:#eb942e;right:3px;top:3px}.opt{display:flex;text-align:left;align-items:center;gap:14px;border:1px solid var(--line);width:100%;margin:10px 0;padding:11px 15px;font-size:16px;border-radius:11px}.opt b{display:grid;place-items:center;min-width:30px;height:30px;border-radius:8px;background:#eff2f8;font-size:15px}.opt.right{background:#effaf7;border-color:#86cbb5;color:#0b7158}.right b{background:#168469;color:white}.opt.wrong{background:#fff3f2;color:#ac4037;border-color:#efbdb8}.opt strong{margin-left:auto;font-size:14px;white-space:nowrap}.answer{margin:23px 0 18px;border-radius:13px;padding:20px 22px;background:#f4f5ff;overflow-wrap:anywhere}.answer h3,.accent{color:var(--blue)}p{margin:10px 0;line-height:1.85;overflow-wrap:anywhere}.memo{border-top:1px solid #dfe1fb;margin-top:15px;padding-top:13px}.memo b{color:var(--blue);margin-right:12px}.links{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.links button{padding:5px 10px}.foot{margin-top:20px}.foot button{min-width:90px}pre{overflow:auto;background:#172442;color:#e7efff;padding:18px;border-radius:12px;font-size:14px;line-height:1.75;tab-size:3}img,.drawing{max-width:100%;max-height:540px;display:block;margin:14px auto;background:white;border-radius:6px}table{width:100%;border-collapse:collapse;text-align:left;font-size:15px;overflow-wrap:anywhere}td,th{padding:12px 7px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:14px}td button{padding:4px 7px;color:var(--blue);font-weight:bold}td:nth-child(2){max-width:140px}td:last-child{width:28%}.result{overflow-wrap:anywhere;display:block;text-align:left;width:100%;border-bottom:1px solid var(--line);padding:15px 4px;font-size:16px}.result span{display:block;margin-top:4px;font-size:14px;color:var(--muted)}#err{color:#b23934;font-size:14px}.phone{display:none}.bookmark{display:flex;align-items:center;gap:5px}.bookmark svg{width:18px}.bookmark.active{color:#995509;background:#fff6df}.num{font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums}.slidetext{white-space:pre-line}a{color:var(--blue)}.light{background:#f7f9fc;padding:15px;border-radius:12px;margin:14px 0}
 @media(max-width:800px){.layout{display:block;padding:14px 0 38px}.top{flex-wrap:wrap;gap:0;padding-top:14px}nav{width:100%;justify-content:space-between}nav button{height:50px;padding:6px;font-size:15px}.logo{font-size:18px}.logo svg{width:32px}aside.card,.card{padding:16px;border-radius:14px}aside.card{margin-bottom:13px}.phone{display:block}.tabs{margin:0 0 9px}.desk,#drawer{display:none}#drawer.open{display:block}.grid{grid-template-columns:repeat(6,1fr)}h1{font-size:19px}.answer{padding:15px;margin-top:17px}.row{gap:6px}.opt{padding:10px;gap:10px}.bookmark{padding:7px}.foot button{min-width:76px;padding:8px 10px}td,th{padding:9px 3px;font-size:14px}td:nth-child(2){max-width:82px}td:last-child{width:24%}td button{padding:4px}.tag{padding:3px 6px}.wrap{width:94%}form{gap:6px}form button{padding:9px 11px}.top small{font-size:13px}}
-mark{background:#ffe69c;color:#533619;border-radius:3px}nav{gap:2px}nav button{padding-inline:10px}@media(max-width:800px){nav button{padding-inline:2px;font-size:14px}}@media(min-width:801px) and (max-width:920px){.top small{display:none}}</style>
+mark{background:#ffe69c;color:#533619;border-radius:3px}nav{gap:2px}nav button{padding-inline:10px}@media(max-width:800px){nav button{padding-inline:2px;font-size:14px}}@media(min-width:801px) and (max-width:920px){.top small{display:none}}progress{width:100%;height:9px;accent-color:var(--blue)}#response{flex-wrap:wrap;margin:12px 0}#response input{min-width:115px}.opt:disabled{opacity:1;cursor:default}.reply{padding:12px 15px;border-radius:10px;overflow-wrap:anywhere;margin:12px 0}.good{background:#e8f8f1;color:#096947}.bad{background:#fff0ef;color:#a83832}.grid .on{outline:2px solid #817def;outline-offset:1px}.opt.wrong:disabled{background:#fff0ef}.opt.right:disabled{background:#effaf7}.opt:disabled:not(.right):not(.wrong){background:white}nav button:last-child{order:-1}nav button:first-child{order:-2}@media(max-width:1030px){.top{flex-wrap:wrap}.top small{display:none}}@media(max-width:800px){nav{display:grid;grid-template-columns:repeat(3,1fr);padding:9px 0}nav button{height:37px;border:0;border-radius:8px}nav .on{background:var(--pale)}.top small{display:block}#response input{flex-basis:100%}#response button{width:100%}}</style>
 <header><div class="wrap row between top"><div class="logo"><svg viewBox="0 0 40 40" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><rect width="40" height="40" rx="11" fill="#4845c6" stroke="none"/><rect x="11" y="11" width="18" height="18" rx="3"/><path d="M15 7v4m5-4v4m5-4v4M15 29v4m5-4v4m5-4v4M7 15h4m-4 5h4m-4 5h4M29 15h4m-4 5h4m-4 5h4"/><path d="M17 17h6v6h-6z" fill="white"/></svg>51 单片机复习</div><small>92 道题 · 79 页课件</small><nav id="nav"></nav></div></header>
 <div class="wrap layout"><aside class="card"><h2 class="desk">快速定位</h2><div class="tabs"><button id="qb" onclick="mode(0)">按题号</button><button id="pb" onclick="mode(1)">按 PPT 页码</button></div><form onsubmit="jump();return false"><input id="field" inputmode="numeric" aria-label="输入题号或页码" autocomplete="off"><button class="primary">定位</button><button type="button" class="line phone" onclick="$('drawer').classList.toggle('open')">目录</button></form><div id="err" role="status"></div><div id="drawer"></div></aside><main class="card" id="content"></main></div>
 <script>
@@ -10,21 +10,68 @@ const D=[{"i": 1, "a": "C", "t": "code 存程序常量", "e": ["题眼是“程�
 const $=id=>document.getElementById(id),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),type=i=>i<=35?'选择题':i<=80?'填空题':i<=88?'简答题':'程序题',btn=(s,f,c='')=>'<button class="'+c+'" onclick="'+f+'">'+s+'</button>',pg=n=>btn((n<0?'相关 ':'')+'P'+Math.abs(n),'go(1,'+Math.abs(n)+')',n<0?'line':'soft')
 let id=1,page=1,view=0,by=0,shown=true,pick='',marks=[],lastPage=0
 try{marks=JSON.parse(localStorage.mcuMarks||'[]')}catch{}
+let attempts={},current=1,fromQuiz=false
+try{let state=JSON.parse(localStorage.getItem('mcuPractice1'));if(state&&Number.isInteger(state.current)&&state.current>=1&&state.current<=80){current=state.current;attempts=state.attempts||{}}}catch{}
+function persist(){try{localStorage.setItem('mcuPractice1',JSON.stringify({attempts,current}))}catch{}}
+const variants={
+36:'128B|128字节',37:'外部中断0|外中断0|INT0|外部中断0中断|外部中断0的中断号',39:'片内与片外|片内、片外|片内外|片内或片外|片内及片外|片内和片外的|内部和外部|片外和片内',40:'高优先级',42:'高电平|VCC|电源正极|电源正端|+5V|5V|正电源|电源正|高|逻辑1',43:'专用',44:'外部|片外的',45:'4KB|4K',47:'函数返回值|返回数值',49:'0x98|98',50:'13',54:'32位',55:'MCS-51|MCS51|51|8051内核',56:'11位',57:'0x99|99',58:'四|4个',59:'低电平有效',60:'D0H|0xD0',62:'共阴|共阴极数码管',65:'控制|CB|Control Bus',66:'字形码|段选码|段码值',67:'溢出频率|溢出速率|溢出次数/秒',68:'进位标志|进位标志位',69:'16位',71:'精简|RISC|精简指令集|RISC指令集',72:'片外程序|外部程序|程序存储器',73:'11.0592MHz|11059200Hz',74:'数据|DB|Data Bus',75:'LED|发光二极管|LED灯|二极管LED',76:'通用',78:'位选择|位选线|位控',80:'共阳|共阳极数码管'}
+function grade(i,values){
+ let norm=s=>clean(s).replace(/[。.]$/,'')
+ let v=values.map(norm),a=D[i-1].a
+ if(i===70)return [['1','一','1位','一位'].includes(v[0]),['视觉暂留','视觉暂留效应','视觉暂留现象','视觉残留','视觉惰性','视觉暂留特性'].includes(v[1])]
+ if(i===77){let r=v.map(s=>({'p3.4':'t0','p3.5':'t1','t0(p3.4)':'t0','t1(p3.5)':'t1'}[s]||s));return r.map((s,k)=>['t0','t1'].includes(s)&&(!k||s!==r[0]))}
+ return [[a,...(variants[i]||'').split('|')].filter(Boolean).map(norm).includes(v[0])]
+}
+function practice(n){current=n;persist();go(5)}
+function submitQuiz(letter){
+ if(view!==5||attempts[current])return
+ let i=current,values=i<=35?[letter]:[...document.querySelectorAll('#response input')].map(el=>el.value.trim())
+ if(values.some(v=>!clean(v))){$('notice').textContent='请填写所有空格。';return}
+ let checks=grade(i,values);attempts[i]={values,checks,ok:checks.every(Boolean)};persist();mode(0);render()
+ $('verdict').scrollIntoView({block:'nearest'})
+}
+function retry(){delete attempts[current];persist();mode(0);render()}
+function explain(){shown=true;go(0,current);fromQuiz=true;render()}
+function resetQuiz(){if(confirm('清空 80 道题的答题记录并重新开始？收藏不受影响。')){attempts={};practice(1)}}
+function quiz(){
+ let i=current,x=D[i-1],a=attempts[i],all=Object.values(attempts),count=all.length,right=all.filter(r=>r.ok).length
+ let h='<div class="row between"><h2>自主答题</h2>'+btn('重新开始','resetQuiz()','line')+'</div><div class="tabs">'+btn('选择题 1–35','practice(1)',i<=35?'on':'')+btn('填空题 36–80','practice(36)',i>35?'on':'')+'</div><div class="row between"><small>已答 '+count+' / 80</small><small>正确 '+right+'　错误 '+(count-right)+'</small></div><progress max="80" value="'+count+'"></progress><p><b class="num">第 '+i+' 题</b>　<span class="tag">'+type(i)+'</span></p><h1>'+esc(x.q)+'</h1>'
+ if(i<=35)x.o.forEach((v,k)=>{
+ let l='ABCD'[k],chosen=a&&a.values[0]===l,ok=a&&l===x.a
+ h+='<button class="opt '+(ok?'right':chosen?'wrong':'')+'" '+(a?'disabled':'onclick="submitQuiz(\''+l+'\')"')+'><b>'+l+'</b>'+esc(v)+(ok?'<strong>正确答案</strong>':chosen?'<strong>你的选择</strong>':'')+'</button>'
+ })
+ else{
+ let size=x.q.match(/_{3,}/g).length
+ if(!a)h+='<form id="response" onsubmit="event.preventDefault();submitQuiz()">'
+ for(let k=0;k<size;k++){
+ let name=size===1?'你的答案':'第 '+(k+1)+' 空'
+ h+=a?'<div class="reply '+(a.checks[k]?'good':'bad')+'">'+name+'　'+esc(a.values[k])+'　'+(a.checks[k]?'✓ 正确':'✗ 未匹配')+'</div>':'<input aria-label="'+name+'" placeholder="'+name+'" required maxlength="100" autocapitalize="off" autocomplete="off" spellcheck="false">'
+ }
+ if(!a)h+='<button class="primary">提交答案</button></form><small id="notice" role="status">忽略空格和英文大小写，支持常见等价写法。</small>'
+ }
+ if(a)h+='<section id="verdict" role="status" class="reply '+(a.ok?'good':'bad')+'"><b>'+(a.ok?'回答正确':'回答错误')+'</b><div>参考答案　'+esc(x.a)+(i<=35?'　'+esc(x.o['ABCD'.indexOf(x.a)]):'')+'</div></section><div class="row">'+btn('查看解析','explain()','soft')+btn('重新作答','retry()','line')+'</div>'
+ let missing=D.slice(0,80).find(x=>!attempts[x.i]),wrong=D.slice(0,80).filter(x=>attempts[x.i]&&!attempts[x.i].ok)
+ h+='<div class="row between foot">'+(i>1?btn('上一题','practice('+(i-1)+')','line'):'<span></span>')+(i<80?btn('下一题','practice('+(i+1)+')','primary'):missing?btn('继续未答题','practice('+missing.i+')','primary'):'<b>全部完成</b>')+'</div>'
+ if(count===80)h+='<p class="light">本轮答题完成，正确率 '+(100*right/80).toFixed(1)+'%。</p>'
+ if(wrong.length)h+='<hr><h3>错题回顾</h3><div class="links">'+wrong.map(x=>btn(x.i,'practice('+x.i+')','line')).join('')+'</div>'
+ return h
+}
+
 function mode(m){
  by=m;$('qb').className=m?'':'on';$('pb').className=m?'on':'';$('field').placeholder=m?'页码 1–79':'题号 1–92';$('field').value='';$('err').textContent=''
  let start=1,html='<hr><h3>'+(m?'课件目录':'题目目录')+'</h3>'
  for(let end of m?[1,7,17,28,33,49,64,79]:[35,80,88,92]){
- let name=m?['考核方式','单片机概述','硬件结构','C51 编程','显示接口','中断系统','定时器','串行口'][[1,7,17,28,33,49,64,79].indexOf(end)]:type(end),n=m?page:id
+ let name=m?['考核方式','单片机概述','硬件结构','C51 编程','显示接口','中断系统','定时器','串行口'][[1,7,17,28,33,49,64,79].indexOf(end)]:type(end),n=m?page:view===5?current:id
  html+='<details '+(n>=start&&n<=end?'open':'')+'><summary>'+name+'<small>'+start+' – '+end+'</small></summary><div class="grid">'
- for(let i=start;i<=end;i++)html+=btn(i,'go('+m+','+i+')',(i===n?'on ':'')+(!m&&marks.includes(i)?'mark':''))
+ for(let i=start;i<=end;i++)html+=btn(i,view===5&&!m&&i<=80?'practice('+i+')':'go('+m+','+i+')',(view===5&&!m&&attempts[i]?(attempts[i].ok?'good ':'bad '):'')+(i===n?'on ':'')+(!m&&marks.includes(i)?'mark':''))
  html+='</div></details>';start=end+1}
  $('drawer').innerHTML=html+'<small>'+(m?'按原始幻灯片顺序编号，含封面。':'末四题按原文顺序编为 89–92。橙点表示已收藏。')+'</small>'
 }
-function jump(){let v=$('field').value.trim().normalize('NFKC'),m=/^p/i.test(v)?1:by,n=Number(v.replace(/^(ppt|p|第)\s*/i,'').replace(/[题页]$/,''));if(!Number.isInteger(n)||n<1||n>(m?79:92)){$('err').textContent='请输入 1 至 '+(m?79:92)+' 的整数';return}go(m,n)}
+function jump(){let v=$('field').value.trim().normalize('NFKC'),m=/^p/i.test(v)?1:by,n=Number(v.replace(/^(ppt|p|第)\s*/i,'').replace(/[题页]$/,''));if(!Number.isInteger(n)||n<1||n>(m?79:92)){$('err').textContent='请输入 1 至 '+(m?79:92)+' 的整数';return}if(view===5&&!m&&n<=80)return practice(n);go(m,n)}
 function go(v,n){
- let back=v===4&&returnSearch
+ fromQuiz=false;if(v===5)returnSearch=false;let back=v===4&&returnSearch
  if(view===4&&v!==4)offset=window.scrollY
- returnSearch=v===4?false:view===4||returnSearch
+ returnSearch=v===4||v===5?false:view===4||returnSearch
  hitPage=view===4&&v===1
  lastPage=view===1&&v===0?page:0;view=v;if(!v){id=n||id;pick=''}if(v===1)page=n||page;$('drawer').classList.remove('open');mode(v===1?1:0);render();window.scrollTo(0,back?offset:0);if(v===4&&!back) $("kw").focus({preventScroll:true})}
 function save(){marks=marks.includes(id)?marks.filter(i=>i!==id):marks.concat(id);try{localStorage.mcuMarks=JSON.stringify(marks)}catch{}mode(by);render()}
@@ -36,6 +83,7 @@ function diagram(port){
 function question(x){
  let {i,q,o,c,s,a,t,e,p}=x,marked=marks.includes(i)
  let top='<div class="row between"><div class="row"><span class="tag">'+type(i)+'</span><span class="num">第 '+i+' 题</span></div><div class="row">'+btn(shown?'隐藏解析':'查看解析','shown=!shown;pick=\'\';render()','accent')+btn('<svg viewBox="0 0 20 22" stroke="currentColor" fill="'+(marked?'currentColor':'none')+'" stroke-width="1.7"><path d="M4 3H16V19L10 15L4 19Z"/></svg>'+(marked?'已收藏':'收藏'),'save()','bookmark'+(marked?' active':''))+'</div></div>'
+ if(i<=80&&!fromQuiz)top+=btn('自主答题','practice('+i+')','soft')
  if(lastPage)top+=btn('返回 PPT 第 '+lastPage+' 页','go(1,'+lastPage+')','soft')
  if(i>88)top+='<p class="muted">程序题第 '+(i-88)+' 题 · 原文标号 '+[4,2,3,4][i-89]+'</p>'
  let h=top+'<h1>'+esc(q)+'</h1>'
@@ -79,9 +127,11 @@ function searchScreen(){
  $('kw').value=keyword;findAll(keyword,scope)
 }
 function render(){
- $('nav').innerHTML=['逐题讲解','PPT 索引','考前速记','收藏','搜索'].map((t,i)=>btn(t,'go('+i+')',view===i?'on':'')).join('')
+ $('nav').innerHTML=['逐题讲解','PPT 索引','考前速记','收藏','搜索','自主答题'].map((t,i)=>btn(t,'go('+i+')',view===i?'on':'')).join('')
+ if(view===5){$('content').innerHTML=quiz();return}
  if(view===4)return searchScreen()
  $('content').innerHTML=view===0?question(D[id-1]):view===1?slide():view===2?'<h2>考前速记</h2><p class="muted">点题号查看讲解，点页码打开课件。~ 表示仅主题相关。</p><input type="search" style="width:100%" placeholder="搜索考点、题干或答案" oninput="$(\'rows\').innerHTML=recap(this.value.trim())"><div id="rows">'+recap()+'</div>':'<h2>我的收藏 · '+marks.length+'</h2><p class="muted">收藏保存在当前浏览器中。'+(marks.length?'':'在逐题讲解中点「收藏」，即可在这里集中复习。')+'</p>'+D.filter(x=>marks.includes(x.i)).map(result).join('')
+ if(fromQuiz)$('content').innerHTML=btn('返回答题','practice(current)','soft')+'<hr>'+$('content').innerHTML
  if(returnSearch)$('content').innerHTML=btn('返回搜索结果','go(4)','soft')+'<hr>'+$('content').innerHTML
 }
 go(0,1)
